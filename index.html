@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Natural Voice · 中英文改写示例</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#1c2a49;--blue:#254fc6;--paper:#fffefa;--muted:#57647a;--line:#ced6e4}
+body{margin:0;color:var(--ink);background:radial-gradient(#365da51a .8px,transparent 1px) 0 0/18px 18px,#f5f7fb;font:16px/1.55 "Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}
+button,a{font:inherit;color:inherit;cursor:pointer}
+button{border:none;background:none;padding:0}
+a{text-decoration:none}
+:focus-visible{outline:3px solid #e28826;outline-offset:4px}
+.wrap{max-width:1100px;width:89%;margin:auto}
+header,nav,.brand,.tools,.row,.examples,.toggle,.copy,.github,.hint,footer{display:flex;align-items:center}
+header,.row,footer{justify-content:space-between}
+header{padding:28px 0 12px}
+.brand{gap:10px;font:bold 26px Georgia,serif;letter-spacing:-1px}
+.brand svg{color:var(--blue);width:39px;height:39px}
+nav{gap:23px;font-size:15px;font-weight:600}
+.tools{border-radius:24px;background:#e5eaf4;padding:3px}
+.tools button{padding:5px 13px;border-radius:20px;font-size:14px;color:var(--muted)}
+.tools [aria-pressed=true]{background:white;color:var(--blue);box-shadow:0 1px 4px #162b5720}
+.github{gap:7px}
+.github:hover,footer a:hover{color:var(--blue);text-decoration:underline}
+.hero{display:flex;align-items:center;justify-content:space-between;padding:34px 2% 38px;gap:12px}
+h1{font-size:clamp(38px,5.2vw,66px);line-height:1.25;letter-spacing:-.055em;margin:0;font-weight:800}
+:lang(en) h1{font-family:Georgia,serif;font-size:clamp(44px,5.5vw,74px);letter-spacing:-.065em}
+.hero p{text-wrap:pretty;color:var(--muted);margin:20px 0 0;font-size:18px;max-width:570px}
+.sketch{width:33%;max-width:340px;color:var(--blue);flex:none}
+.row{margin:0 0 16px;gap:16px}
+.examples{gap:5px;flex-wrap:wrap}
+.examples button{display:flex;gap:8px;align-items:center;padding:10px 17px;border-radius:25px;font-size:15px;font-weight:600}
+.examples button:hover{background:#dfe8fd}
+.examples [aria-pressed=true],.examples [aria-pressed=true]:hover,.copy{background:var(--blue);color:white}
+.examples svg,.copy svg,.hint svg{width:19px;height:19px;flex:none}
+.toggle{gap:9px;color:var(--muted);font-size:14px;flex:none}
+.toggle i{display:block;width:36px;border-radius:18px;background:#738099;padding:3px}
+.toggle i:before{display:block;content:"";width:16px;height:16px;border-radius:50%;background:white}
+.toggle[aria-pressed=true] i{background:var(--blue)}
+.toggle[aria-pressed=true] i:before{margin-left:auto}
+.book{display:grid;grid-template-columns:1fr 1fr;position:relative;isolation:isolate;box-shadow:0 5px 0 -2px #fff,0 6px 0 -2px #cad1df,0 14px 28px -12px #25395a36;border-radius:17px}
+article{border:1px solid #d6dbe4;border-radius:17px 6px 6px 17px;background:linear-gradient(270deg,#263c6611,transparent 5%),var(--paper);padding:32px 9% 46px;min-width:0;min-height:310px}
+article+article{border-radius:6px 17px 17px 6px;background:linear-gradient(90deg,#263c6611,transparent 5%),var(--paper)}
+h2{font:600 16px/1.6 "Segoe UI","Microsoft YaHei",sans-serif;display:flex;align-items:center;gap:9px;margin:0;color:var(--muted)}
+h2 svg{width:19px;height:19px}
+article+article h2{color:var(--blue)}
+#after{text-wrap:balance}
+article p{font:500 22px/42px "LXGW WenKai GB","Kaiti SC",KaiTi,STKaiti,Georgia,serif;margin:18px 0 0;min-height:168px;background:repeating-linear-gradient(transparent 0 41px,#e0e6f1 41px 42px);overflow-wrap:anywhere}
+:lang(en) article p{font-family:Georgia,serif;font-size:21px}
+.rings{position:absolute;inset:9% auto 9% 50%;transform:translateX(-50%);display:flex;flex-direction:column;justify-content:space-between}
+.rings b{width:36px;height:8px;border-radius:10px;background:linear-gradient(#99a3b6,#f5f7fa 36%,#919aac 72%,#536078);box-shadow:0 2px 2px #162b5750}
+.rings b:before,.rings b:after{content:"";position:absolute;margin-top:-3px;margin-left:-3px;background:#34415e;width:14px;height:14px;border-radius:50%;z-index:-1}
+.rings b:after{right:-3px}
+mark{background:none;color:inherit}
+:lang(zh) #after mark{white-space:nowrap}
+.show #before mark{background:linear-gradient(transparent 13%,#ffe3dc 13% 94%,transparent 94%);text-decoration:line-through #cc5547 1.6px}
+.show #after mark{background:linear-gradient(transparent 64%,#ffe385 64% 96%,transparent 96%)}
+footer{gap:18px;margin:30px 0 0;padding:0 4px 18px}
+.hint{gap:10px;font-size:16px;color:#354f89}
+.hint svg{width:23px;height:23px;color:var(--blue)}
+.copy{flex:none;border-radius:10px;gap:9px;padding:12px 19px;font-size:15px;font-weight:600}
+.copy:hover{background:#193fa9}
+.disclaimer{font-size:13px;color:var(--muted);padding:0 4px 26px;margin:0}
+.disclaimer a{text-decoration:underline;text-underline-offset:3px}
+dialog{border:1px solid var(--line);border-radius:18px;width:min(90%,520px);padding:24px;color:var(--ink)}
+dialog::backdrop{background:#15233d66}
+textarea{width:100%;font:inherit;margin:12px 0;padding:8px}
+@media(max-width:850px){
+.hero{padding:34px 0}.hero p{font-size:16px}.examples button{padding:9px 12px}.row{align-items:flex-start;flex-direction:column;gap:9px}.toggle{align-self:flex-end}
+article p{font-size:20px}article{padding:24px 10%}.wrap{width:92%}
+}
+@media(max-width:660px){
+header{padding:18px 0 8px}.brand{font-size:21px;gap:5px}.brand svg{width:30px}nav{gap:12px}.tools button{padding:5px 10px}.github span{display:none}
+.hero{padding:24px 0 25px;display:block;position:relative}
+h1,:lang(en) h1{font-size:clamp(28px,7.6vw,44px);max-width:72%;text-wrap:balance}
+.sketch{position:absolute;width:28%;top:20px;right:0}
+.hero p{margin-top:14px;font-size:15px;max-width:92%}
+.examples{display:grid;width:100%;grid-template-columns:1fr 1fr;gap:6px}
+.examples button{justify-content:center;font-size:14px;background:#e7ecf5}
+.toggle{font-size:13px;padding:4px}.row{gap:8px;margin-bottom:8px}
+.book{grid-template-columns:1fr}
+article,article+article{border-radius:12px 12px 4px 4px;padding:19px 7% 30px;min-height:0;background:var(--paper)}
+article+article{padding:27px 7% 24px;border-radius:4px 4px 12px 12px;box-shadow:inset 0 7px 12px -10px #24304277}
+article p,:lang(en) article p{font-size:18px;line-height:32px;margin-top:10px;min-height:64px;background:repeating-linear-gradient(transparent 0 31px,#e0e6f1 31px 32px)}
+.rings{position:relative;grid-row:2;inset:auto;height:0;flex-direction:row;transform:none;align-items:center;padding:0 6%}
+.rings b{transform:rotate(90deg) scale(.77)}
+footer{align-items:flex-start;flex-direction:column;margin:22px 0 0;gap:16px}.hint{align-items:flex-start;font-size:15px}
+.copy{justify-content:center;width:100%}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<div class="brand"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M4 23C4 14 8 8 16 6c14-4 23 5 20 16-2 7-12 11-19 9L7 36l2-8Q4 26 4 23Z" fill="currentColor"/><path d="M10 21q3-12 5-2t5-1 5-1 5-1" fill="none" stroke="white" stroke-width="2.6" stroke-linecap="round"/></svg>Natural Voice</div>
+<nav><div class="tools"><button id="zh" lang="zh-CN" aria-pressed="true">中文</button><button id="en" lang="en" aria-pressed="false">EN</button></div>
+<a class="github" href="https://github.com/msmapwr/natural-voice" aria-label="GitHub"><svg width="23" height="23" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .7A11.5 11.5 0 0 0 8.4 23.1c.6.1.8-.3.8-.6v-2.2c-3.2.7-3.9-1.4-3.9-1.4-.6-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.6 1.3 3.3 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.1v3.2c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .7Z"/></svg><span>GitHub</span></a></nav>
+</header>
+<main>
+<div class="hero">
+<div><h1 id="title"></h1><p id="intro"></p></div>
+<svg class="sketch" viewBox="0 0 340 180" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M9 153c54-41 92-31 71-14S39 153 59 133c21-21 99-35 83-14s-39 30-40 22c-2-13 53-23 67-8s-4 19-12 19c-10 0-8-9 22-7"/>
+<path d="M46 71c14-1 18-8 20-23 1 16 7 22 18 23-12 3-16 8-19 23-2-15-5-20-19-23Z" fill="#ffdf65"/>
+<path d="M112 47l4-17m13 22 14-13m-7 27 15-2m146 41c10 0 13-6 15-16 2 12 4 14 14 16-11 2-13 4-15 16-1-11-5-14-14-16Z"/>
+<path d="M212 98q32 12 15 38l-12 14m33-68q40 13 36 42"/>
+<path d="M220 143c-8-8-24 1-22 7l25 12 7-13Zm62-26c9-10 24-1 22 5l-27 11-4-12Z" fill="currentColor"/>
+<path d="M207 70q-26-14-36 6m67-31q16-23 36-21"/>
+<path d="M173 76c-15-13-18-5-10 3-14-3-13 7-2 7-6 10 4 12 9 4q6-3 3-14Zm98-49c-5-12 2-18 6-5 9-15 15-7 7 2 15-4 14 4 2 7q-8 4-15-4Z" fill="#fffefa"/>
+<g transform="translate(178 146) rotate(36)">
+<path d="M0 0-23-38v-105q1-12 23-12t23 12v105Z" fill="#ffdf65"/>
+<path d="M-23-117v-26q1-12 23-12t23 12v26Z" fill="#ffb6a4"/>
+<path d="M-23-128q23-7 46 0v12q-24-7-46 0Z" fill="#fffefa"/>
+<path d="m0 0-23-38 11-6 12 6 12-6 11 6Z" fill="#fffefa"/>
+<path d="m0 0-8-13q9-4 16 0Z" fill="currentColor"/>
+<path d="M-14-109v35m28-35v20M-9-87v5m13-6v5m-14 10q10 10 16-2"/>
+</g>
+<path d="M242 164h46m-37 6h16m31-123 17-9m-19 22 25-1"/>
+</svg>
+</div>
+<div class="row"><div class="examples" id="examples" role="group"></div><button class="toggle" id="toggle" aria-pressed="true"><i></i><span id="marks"></span></button></div>
+<section class="book show" id="book" aria-live="polite" aria-atomic="true">
+<article><h2><span id="draft"></span></h2><p id="before"></p></article>
+<article><h2><span id="edit"></span></h2><p id="after"></p></article>
+<div class="rings" aria-hidden="true"><b></b><b></b><b></b><b></b><b></b><b></b><b></b></div>
+</section>
+<footer><div class="hint"><span id="note"></span></div><button class="copy" id="copy"><span id="copyText" aria-live="polite"></span></button></footer>
+<p class="disclaimer"><span id="caption"></span> <a id="guide" href="https://github.com/msmapwr/natural-voice#readme"></a></p>
+</main>
+</div>
+<dialog><form method="dialog"><label id="manual" for="prompt"></label><textarea id="prompt" rows="5" readonly></textarea><button class="copy" id="close"></button></form></dialog>
+<script>
+const $ = id => document.getElementById(id);
+const icons = [
+  'M3 4h18v13H9l-6 4z M7 9h10 M7 13h6',
+  'M3 10l14-6v16L3 14z M6 15l2 6h4l-2-5 M21 9v6',
+  'M4 3h12l4 4v14H4z M15 3v6h5 M8 13h8 M8 17h5',
+  'M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14',
+  'M4 21l1-5L17 4q4-2 4 3L9 20z M14 7l4 4',
+  'M3 12l6 6L21 5',
+  'M9 17c0-3-5-4-5-9a8 8 0 0116 0c0 5-5 6-5 9z M10 21h4',
+  'M9 9h12v12H9z M15 6V3H3v12h3'
+];
+function icon(i){
+  return '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="'+icons[i]+'"/></svg>';
+}
+const locales = {
+ zh:{
+  labels:{title:'让文字读起来更自然',intro:'中英文写作技能，帮你删去套话，保留自己的语气。',draft:'原稿',edit:'改写后',marks:'标出重点改动',copyText:'复制改写提示词',caption:'这里展示的是预写示例。把提示词和原稿一起发给装有 Natural Voice 的 AI 助手即可改写。',guide:'安装指南',manual:'请手动复制提示词',close:'关闭'},
+  name:'中英文改写示例',group:'选择写作场景',done:'已复制提示词',
+  cases:[
+   ['工作消息','[想跟大家同步一下，由于]客户还没确认方案，[原定于]周五[举行]的评审会[将推迟到]下周二。[还]请大家[提前做好相应的时间安排]。','客户还没确认方案，周五的评审会[改到下周二]。请大家[留出时间]。','保留改期原因和两个日期，让同事一眼看到要改哪场会。','轻改这条工作消息，语气自然，保留原因、时间和对同事的请求。'],
+   ['产品更新','[我们很高兴地宣布，]本次更新[为大家带来了全新的]离线阅读功能。下载文章后，即使没有网络，[您也可以随时随地畅享阅读。]','[现在可以离线阅读了。]下载文章后，没有网络也能[打开阅读]。','先说功能，再说使用条件。下载这一步不能省。','改写这则产品更新，让读者看懂变化和使用条件，保留原文的功能范围。'],
+   ['学术摘要','[值得注意的是，]这项试点研究[所得到的结果]表明，调整排班可能与等候时间缩短[存在一定的相关性]。','这项试点研究[提示]，调整排班[可能与等候时间缩短有关]。','“试点”和“可能”限定了证据强度，相关性不能写成因果关系。','轻改这段摘要，保留数据、引用、研究范围和不确定性，区分相关与因果。'],
+   ['日常随笔','[在忙碌的生活中，我们常常会忽略身边的美好。]今天下班走了一站路，发现巷口的桂花开了。[这一刻让我深刻地意识到，幸福其实就藏在生活的细节里。]','今天下班走了一站路，发现巷口的桂花开了。[这点小事就让我觉得幸福。]','把感受留给这次散步，删去替所有人下的结论。','深改这段随笔，保留场景和感受，删掉空泛的议论，不添加个人经历。']
+  ]
+ },
+ en:{
+  labels:{title:'Sound like yourself',intro:'Natural Voice edits English and Chinese drafts. See what changes when the extra words go and your voice stays.',draft:'Original',edit:'Revised',marks:'Show key edits',copyText:'Copy prompt',caption:'These are prepared examples. Send the prompt and your draft to an assistant with Natural Voice installed.',guide:'Installation guide',manual:'Copy this prompt manually',close:'Close'},
+  name:'Editing examples',group:'Choose an example',done:'Prompt copied',
+  cases:[
+   ['Team chat','[I wanted to reach out to let you know that] Friday’s review [has been rescheduled for] Tuesday [of next week because] the client hasn’t confirmed the plan yet. [Please adjust your calendars accordingly.]','The client hasn’t confirmed the plan yet, so Friday’s review [moves to next Tuesday]. Please [update your calendars].','Keep the reason and both dates so people know which meeting to move.','Lightly edit this team message. Keep the reason, dates, and request intact.'],
+   ['Release notes','[We’re thrilled to introduce an exciting new feature that empowers you to] read articles offline. [Simply] download an article and [enjoy a seamless reading experience] without an internet connection.','[You can now] read articles offline. Download an article [first], then read it without an internet connection.','Lead with the feature. Keep the download step readers need.','Edit these release notes. Explain what changed and keep the usage conditions.'],
+   ['Research','[It is important to note that] the results [obtained in the course of] this pilot study suggest that a change in scheduling may be associated with shorter wait times.','[This pilot study suggests] that a change in scheduling [may be associated with] shorter wait times.','The pilot found a possible link. A causal claim would go beyond the evidence.','Edit this abstract for clarity. Preserve citations, scope, uncertainty, and the distinction between association and cause.'],
+   ['Personal essay','[In the hustle and bustle of daily life, it’s easy to overlook the little things.] On my walk home today, I noticed the lilacs on the corner were in bloom. [It was a powerful reminder that joy can be found in the simplest of moments.]','On my walk home today, I noticed the lilacs on the corner were in bloom. [That little thing made me happy.]','Keep the detail and the feeling. Let the writer speak for themselves.','Restructure this essay around the original observations and feelings. Keep my voice and avoid adding memories.']
+  ]
+ }
+};
+let language='zh', scene=0, timer;
+function passage(id,text){
+ const el=$(id);
+ el.replaceChildren();
+ text.split(/\[([^\]]+)\]/).forEach((s,i)=>{
+   if(i%2===0) el.append(s);
+   else {const mark=document.createElement('mark');mark.textContent=s;el.append(mark)}
+ });
+}
+function render(){
+ clearTimeout(timer);
+ const data=locales[language];
+ document.documentElement.lang=language==='zh'?'zh-CN':'en';
+ document.title='Natural Voice · '+data.name;
+ for(const [id,text] of Object.entries(data.labels)) $(id).textContent=text;
+ for(const key of Object.keys(locales)) $(key).setAttribute('aria-pressed',key===language);
+ $('examples').setAttribute('aria-label',data.group);
+ data.cases.forEach(([label],i)=>{
+  const button=$('examples').children[i];
+  button.lastChild.textContent=label;
+  button.setAttribute('aria-pressed',i===scene);
+ });
+ const [,before,after,note,prompt]=data.cases[scene];
+ passage('before',before);
+ passage('after',after);
+ $('note').textContent=note;
+ $('prompt').value='$natural-voice '+prompt;
+}
+for (const [i,id] of ['draft','edit','note','copyText'].entries()) $(id).insertAdjacentHTML('beforebegin',icon(i+4));
+locales.zh.cases.forEach((_,i)=>{
+ const button=document.createElement('button');
+ button.innerHTML=icon(i)+'<span></span>';
+ button.onclick=()=>{scene=i;render()};
+ $('examples').append(button);
+});
+for(const key of Object.keys(locales)) $(key).onclick=()=>{language=key;render()};
+$('toggle').onclick=()=> $('toggle').setAttribute('aria-pressed',$('book').classList.toggle('show'));
+$('copy').onclick=async()=>{
+ const prompt=$('prompt').value;
+ try{
+  await navigator.clipboard.writeText(prompt);
+  if(prompt!==$('prompt').value)return;
+  $('copyText').textContent=locales[language].done;
+  clearTimeout(timer);
+  timer=setTimeout(()=>{$('copyText').textContent=locales[language].labels.copyText},2200);
+ }catch{
+  document.querySelector('dialog').showModal();
+  $('prompt').select();
+ }
+};
+render();
+</script>
+</body>
+</html>
