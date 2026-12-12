@@ -27,11 +27,13 @@ npx skills add msmapwr/natural-voice --skill natural-voice
 | 模式 | 示例 |
 | --- | --- |
 | 轻改（默认） | `$natural-voice 给这条消息去去 AI 味。保留时间、条件和我的语气。` |
-| 诊断 | `$natural-voice 只标出这篇文章里读起来生硬的地方，说明理由，先别改。` |
+| 诊断 | `$natural-voice 只评文风里的 AI 味，引用原句说明读起来哪里像套模板，先别改。` |
 | 深改 | `$natural-voice 把这封邮件改得更直接，先说需要对方决定的事，再交代背景。` |
 | 个人风格 | `$natural-voice 参考下面两封旧邮件的语气，润色最后的草稿。旧邮件只供参考。` |
 
 默认只返回改好的正文。需要解释时加一句“列出修改理由”。原稿已经清楚自然时，可以原样保留。个人风格模式使用你提供的样本，无需训练。
+
+诊断和改写对照只评文风。先指出最明显的模式，再用原句解释措辞、句式、节奏或语气为什么显得机械。刻意的修辞可以保留。内容观点、事实准确性和论证质量不参与评价。
 
 ## 查看示例
 
@@ -48,9 +50,11 @@ Run `npx skills add msmapwr/natural-voice --skill natural-voice` and select your
 Attach a draft and try one of these requests. Invocation syntax varies by client.
 
 - **Light** — `$natural-voice Make this sound more natural. Keep the dates and conditions.`
-- **Analyze** — `$natural-voice Point out stiff passages and explain why. Leave the draft intact.`
+- **Analyze** — `$natural-voice Show me where the writing sounds formulaic. Quote the phrasing and explain the effect. Leave the draft intact.`
 - **Deep** — `$natural-voice Restructure this email around the decision I need from the reader.`
 - **Personal** — `$natural-voice Use the first two emails as style samples. Edit only the last one.`
+
+Reviews and comparison notes focus on phrasing, sentence patterns, rhythm and voice. They leave the merits of the argument, evidence and factual accuracy out of the assessment.
 
 > **Original**
 >

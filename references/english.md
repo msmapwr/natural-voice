@@ -1,5 +1,15 @@
 # English editing
 
+## Diagnose the sound of a passage
+
+“We paused to listen. We paused to reflect. We paused to grow.”
+
+The repeated “We paused to” puts the stress in the same place three times. By the third line the reader can predict the beat. A speaker might want that refrain. In a casual email, keep the first opening and vary the next two.
+
+“Quick heads-up, folks. We will commence the implementation process on Friday.”
+
+“Quick heads-up” sounds conversational. “Commence the implementation process” switches to an administrative register mid-message. Suggest a direct verb. The timing of the work falls outside a style review.
+
 ## Make the action easy to find
 
 “We conducted a review of the logs prior to restoring access.” → “We reviewed the logs before restoring access.” The actor and order are known. Keep “The backup was encrypted before transfer” when the backup is the subject and the actor is unknown.
@@ -10,7 +20,7 @@
 
 - “In this pilot, the change was associated with fewer delays.” Keep the scope and association. “The change cut delays” asserts causation.
 - “We aim to ship by June” expresses a goal. “We'll ship in June” changes both the commitment and timing.
-- When a draft says “experts agree” without a source, flag it if asked to review. Avoid inventing a citation or turning the attributed opinion into a fact.
+- Keep attribution such as “experts agree” when editing. Avoid inventing a citation or turning an attributed opinion into a fact.
 - Preserve quotations exactly. If the writer asks for a paraphrase, distinguish it from a direct quote.
 
 ## Listen for the writer
